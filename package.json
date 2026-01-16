@@ -2,8 +2,16 @@
   "name": "primeiros-passos-cypress",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/rafaelfab84/primeiros-passos-cypress-2#readme",
+  "bugs": {
+    "url": "https://github.com/rafaelfab84/primeiros-passos-cypress-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafaelfab84/primeiros-passos-cypress-2.git"
+  },
   "license": "ISC",
-  "author": "",
+  "author": "Rafael",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
